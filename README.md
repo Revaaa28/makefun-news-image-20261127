@@ -5,11 +5,11 @@ from 7 regions on a single broadsheet page — the Hormuz oil shock, a
 Thanksgiving nor'easter that left 961,000 Americans in the dark, and New
 Zealand's one-seat-short parliament lead the front page.
 
-![Competition](https://make.fun/badge/news-image-20261127.svg)
-![Rank](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127/reward.svg)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-Competition page: https://make.fun/c/news-image-20261127
+Competition page: https://make.fun/bounty/news-image-20261127
 
 ## How it works
 
